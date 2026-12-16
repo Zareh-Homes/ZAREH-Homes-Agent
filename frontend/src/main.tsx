@@ -15,6 +15,11 @@ if (theme === "light" || theme === "dark") document.documentElement.dataset.them
  * and they bypass nothing: no API call is made and no session is created.
  */
 async function demoScreen(): Promise<ReactNode | null> {
+  // The clickable prototype on sample data (Prompt UI): /ui/agent/…
+  if (/^\/ui(\/|$)/.test(location.pathname) && (import.meta.env.DEV || import.meta.env.VITE_ENABLE_DEMO === "true")) {
+    const { AgentApp } = await import("./agent/AgentApp.tsx");
+    return <AgentApp />;
+  }
   const key = params.get("demo");
   if (!key || !(import.meta.env.DEV || import.meta.env.VITE_ENABLE_DEMO === "true")) return null;
   const route = location.pathname.replace(/\/+$/, "") || "/";

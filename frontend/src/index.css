@@ -20,6 +20,21 @@
   --warning: 250 178 25;       /* #fab219 */
   --serious: 236 131 90;       /* #ec835a */
   --critical: 208 59 59;       /* #d03b3b */
+
+  /* Deal Desk design system (components/ui). Navy for text, nav and primary
+     actions; --brand is the brokerage accent, set at runtime from settings. */
+  --navy: 16 37 66;
+  --primary: 16 37 66;
+  --on-primary: 255 255 255;
+  --brand: 179 38 30;
+  --st-overdue: 180 35 24;   --st-overdue-bg: 254 243 242;
+  --st-today: 133 77 14;     --st-today-bg: 254 247 220;
+  --st-fix: 181 71 8;        --st-fix-bg: 255 241 230;
+  --st-unsure: 105 56 185;   --st-unsure-bg: 244 238 255;
+  --st-waiting: 71 84 103;   --st-waiting-bg: 242 244 247;
+  --st-review: 23 92 211;    --st-review-bg: 239 246 255;
+  --st-done: 6 118 71;       --st-done-bg: 236 253 243;
+  --st-upcoming: 52 64 84;   --st-upcoming-bg: 248 250 252;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -35,6 +50,18 @@
     --accent: 57 135 229;      /* #3987e5 */
     --accent-track: 30 52 82;
     --on-accent: 11 11 11;     /* white on the dark-mode blue is under 4.5:1 */
+
+    --navy: 226 232 240;
+    --primary: 191 212 245;
+    --on-primary: 12 22 40;
+    --st-overdue: 253 162 155;  --st-overdue-bg: 70 22 18;
+    --st-today: 253 224 138;    --st-today-bg: 66 48 8;
+    --st-fix: 253 186 140;      --st-fix-bg: 70 36 12;
+    --st-unsure: 205 185 255;   --st-unsure-bg: 48 30 82;
+    --st-waiting: 208 213 221;  --st-waiting-bg: 44 46 50;
+    --st-review: 160 196 255;   --st-review-bg: 22 40 76;
+    --st-done: 132 225 168;     --st-done-bg: 10 56 34;
+    --st-upcoming: 208 213 221; --st-upcoming-bg: 36 38 42;
   }
 }
 
@@ -50,4 +77,16 @@
   --accent: 57 135 229;
   --accent-track: 30 52 82;
   --on-accent: 11 11 11;
+
+  --navy: 226 232 240;
+  --primary: 191 212 245;
+  --on-primary: 12 22 40;
+  --st-overdue: 253 162 155;  --st-overdue-bg: 70 22 18;
+  --st-today: 253 224 138;    --st-today-bg: 66 48 8;
+  --st-fix: 253 186 140;      --st-fix-bg: 70 36 12;
+  --st-unsure: 205 185 255;   --st-unsure-bg: 48 30 82;
+  --st-waiting: 208 213 221;  --st-waiting-bg: 44 46 50;
+  --st-review: 160 196 255;   --st-review-bg: 22 40 76;
+  --st-done: 132 225 168;     --st-done-bg: 10 56 34;
+  --st-upcoming: 208 213 221; --st-upcoming-bg: 36 38 42;
 }
