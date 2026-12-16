@@ -28,7 +28,7 @@ export const BROKERAGE: BrokerageSettings = {
 };
 
 const ME: Agent = { id: "a1", name: "Maya Okafor", initials: "MO" };
-const AGENTS: Agent[] = [
+export const AGENTS: Agent[] = [
   ME,
   { id: "a2", name: "Priya Nair", initials: "PN" },
   { id: "a3", name: "Tom Lindqvist", initials: "TL" },
@@ -40,7 +40,7 @@ const item = (stage: ChecklistItem["stage"], title: string, owner: ChecklistItem
 
 const base = { conditions: [], deposits: [], commission: [], people: [], documents: [], amendments: [], activity: [] };
 
-const DEALS: DealFile[] = [
+export const DEALS: DealFile[] = [
   {
     ...base,
     id: "d1", tradeNo: "KW-2026-0142", address: "42 Wexford Lane", city: "Hamilton", type: "SALE", side: "BUYER", representation: "SINGLE",

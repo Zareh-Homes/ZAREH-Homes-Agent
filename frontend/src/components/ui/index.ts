@@ -5,3 +5,4 @@ export * from "./controls.tsx";
 export * from "./layout.tsx";
 export * from "./feedback.tsx";
 export * from "./deal.tsx";
+export * from "./desktop.tsx";

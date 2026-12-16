@@ -40,7 +40,11 @@ export type Loadable<T> = { status: "loading" } | { status: "error"; error: stri
 
 /** Load once per `key`; `reload` runs it again. */
 export function useData<T>(load: (s: AgentDataSource) => Promise<T>, key: string): Loadable<T> & { reload: () => void } {
-  const source = useSource();
+  return useLoadable(useSource(), load, key);
+}
+
+/** The loading/error/ready state machine, shared by the agent and office data hooks. */
+export function useLoadable<S, T>(source: S, load: (s: S) => Promise<T>, key: string): Loadable<T> & { reload: () => void } {
   const [state, setState] = useState<Loadable<T>>({ status: "loading" });
   const [tick, setTick] = useState(0);
   useEffect(() => {

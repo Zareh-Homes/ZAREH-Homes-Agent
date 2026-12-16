@@ -25,7 +25,7 @@ d7 lease landlord (Standard Form of Lease pending), d8 fell through (mutual rele
 
 - `frontend/src/lib/brand.ts`: the app name (`APP_NAME = "Deal Desk"`), one constant.
 - `frontend/src/lib/data/`: typed data layer. `index.ts` is the `AgentDataSource` interface and `useData` hook; `mock.ts` is the sample implementation; the real API implements the same interface later.
-- `frontend/src/components/ui/`: the shared design system (status pill/word/dot, buttons, fields, chips, choice cards, file + camera upload, stage bar, checklist row, deal/person/money/condition cards, document row, tabs, progress bar, bottom tab bar, banners, loading/empty/error states, toast with undo, confirm dialog, brand logo). Parts 2 and 3 add side nav, signature pad and chat bubble here.
+- `frontend/src/components/ui/`: the shared design system (status pill/word/dot, buttons, fields, chips, choice cards, file + camera upload, stage bar, checklist row, deal/person/money/condition cards, document row, tabs, progress bar, bottom tab bar, banners, loading/empty/error states, toast with undo, confirm dialog, brand logo). Part 2 added the desktop pieces (`desktop.tsx`: side nav, page header, money lines, confidence, data table); Part 3 adds the signature pad and chat bubble.
 - `frontend/src/agent/`: the agent screens.
 - Brokerage branding comes from brokerage settings (mock: `BROKERAGE` in `mock.ts`). Logos are read from
   `frontend/public/brokerages/kingsway/logo-full.png` and `logo-mark.png`; until those files exist the brokerage name shows in text.

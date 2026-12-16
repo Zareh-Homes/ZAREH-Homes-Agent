@@ -4,11 +4,12 @@
  */
 
 import { useMemo, type ReactNode } from "react";
-import { Routes, navigate, useLocation } from "../app/router.tsx";
+import { Routes, useLocation } from "../app/router.tsx";
+import { RoleSwitcher } from "../prototype/RoleSwitcher.tsx";
 import { APP_NAME } from "../lib/brand.ts";
 import { DataContext, useData, type AgentDataSource } from "../lib/data/index.ts";
 import { createMockData } from "../lib/data/mock.ts";
-import { BottomTabBar, BrandLogo, ToastProvider, brandStyle, focusRing } from "../components/ui/index.ts";
+import { BottomTabBar, BrandLogo, ToastProvider, brandStyle } from "../components/ui/index.ts";
 import { BASE } from "./labels.ts";
 import { TodayScreen } from "./TodayScreen.tsx";
 import { DealsScreen } from "./DealsScreen.tsx";
@@ -36,15 +37,7 @@ function Frame({ children }: { children: ReactNode }) {
             {brand && <BrandLogo brokerage={brand} />}
             <p className="text-sm text-ink-2">{APP_NAME}</p>
           </div>
-          <label className="sr-only" htmlFor="role">View as (demo)</label>
-          <select
-            id="role" defaultValue="agent" onChange={(e) => e.target.value === "agent" && navigate(BASE)}
-            className={`min-h-11 rounded-xl border border-line bg-card px-3 text-base font-medium text-navy ${focusRing}`}
-          >
-            <option value="agent">Agent</option>
-            <option value="office" disabled>Office admin (next)</option>
-            <option value="broker" disabled>Broker (next)</option>
-          </select>
+          <RoleSwitcher current="agent" />
         </div>
         <p className="bg-st-today-bg px-4 py-1 text-center text-sm font-medium text-st-today">Sample data. Nothing is saved or sent.</p>
       </header>
